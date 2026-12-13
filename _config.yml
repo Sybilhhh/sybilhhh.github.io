@@ -90,6 +90,8 @@ publication_category:
     title: 'Efficient Inference and Speculative Decoding'
   multimodal-understanding:
     title: 'Multimodal and Streaming Video Understanding'
+  multimodal-generation:
+    title: 'Multimodal Generation'
 
 # Site Settings
 teaser                   :  # filename of teaser fallback teaser image placed in /images/ for social media previews
