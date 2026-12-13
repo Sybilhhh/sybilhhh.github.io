@@ -3,5 +3,11 @@ main:
     url: /publications/
   - title: "Projects"
     url: /projects/
+  - title: "Talks"
+    url: /talks/
+  - title: "Awards"
+    url: /awards/
+  - title: "Teaching"
+    url: /teaching/
   - title: "CV"
     url: /cv/
