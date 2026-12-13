@@ -16,8 +16,8 @@ My current research focuses on multimodal understanding and generation, streamin
 
 <section class="research-group" aria-labelledby="featured-projects">
   <div class="research-group__header">
-    <h2 class="research-group__title" id="featured-projects">Featured projects</h2>
-    <a class="research-text-link" href="{{ '/projects/' | relative_url }}">All projects <span aria-hidden="true">→</span></a>
+    <h2 class="research-group__title" id="featured-projects">Industry Research</h2>
+    <a class="research-text-link" href="{{ '/projects/' | relative_url }}">View all <span aria-hidden="true">→</span></a>
   </div>
   <div class="research-list">
     {% for project in site.data.research_projects %}

@@ -1,6 +1,6 @@
 ---
 layout: archive
-title: "Projects"
+title: "Industry Research"
 permalink: /projects/
 author_profile: true
 research_style: true
