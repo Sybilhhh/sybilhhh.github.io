@@ -122,6 +122,33 @@ html[data-theme="dark"] {
   object-fit: cover;
 }
 
+.archive a.research-card__figure-link {
+  display: block;
+  background: #fff;
+  color: #405160;
+  text-align: center;
+  text-decoration: none;
+}
+
+.research-card__figure-link img {
+  padding: 0.3rem;
+}
+
+.research-card__figure-link > span {
+  display: block;
+  padding: 0.2rem 0.35rem 0.35rem;
+  font-size: 0.65rem;
+}
+
+.archive a.research-card__figure-link:hover {
+  text-decoration: underline;
+}
+
+.research-card__figure-link:focus-visible {
+  outline: 2px solid #0e6c5d;
+  outline-offset: -3px;
+}
+
 .research-card__body {
   flex: 1;
   min-width: 0;

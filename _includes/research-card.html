@@ -10,7 +10,14 @@
   {% if item.image %}
   <div class="research-card__media{% if include.project %} research-card__media--project{% endif %}">
     {% assign image_path = '/images/research/' | append: item.image %}
+    {% if item.figure %}
+    <a class="research-card__figure-link" href="{{ image_path | relative_url }}">
+      <img src="{{ image_path | relative_url }}" alt="{{ item.alt | escape }}" width="640" height="400" loading="lazy" decoding="async">
+      <span>{{ item.figure | escape }} <span aria-hidden="true">↗</span></span>
+    </a>
+    {% else %}
     <img src="{{ image_path | relative_url }}" alt="{{ item.alt | escape }}" width="640" height="400" loading="lazy" decoding="async">
+    {% endif %}
   </div>
   {% endif %}
   <div class="research-card__body">
