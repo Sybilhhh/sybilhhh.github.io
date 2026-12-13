@@ -23,7 +23,8 @@ repository: "Sybilhhh/sybilhhh.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar: "https://github.com/Sybilhhh.png?size=240"
+  avatar: "yuyang-he-avatar.jpg"
+  avatar_view_box: "inset(35% 17% 18% 17%)"
   name: "Yuyang He"
   pronouns         : # example: "she/her"  
   bio: "AI Researcher | PhD in Statistics, CUHK"
