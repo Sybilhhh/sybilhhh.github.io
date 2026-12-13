@@ -1,24 +1,18 @@
 ---
 layout: archive
 permalink: /
-title: "Yuyang He"
+title: "About me"
 author_profile: true
 research_style: true
 redirect_from:
   - /about/
 ---
 
-<section class="research-intro" aria-labelledby="research-intro-title">
-  <h2 id="research-intro-title">AI Researcher · PhD in Statistics</h2>
-  <p>I’m an AI researcher at Huawei AI Lab working on multimodal understanding and generation, streaming video models, and efficient inference.</p>
-  <p>I received my PhD in Statistics from The Chinese University of Hong Kong in 2025, advised by Professor Xinyuan Song. My doctoral research focused on Bayesian models for multivariate, longitudinal, and time-to-event data.</p>
-  <div class="research-links">
-    <a class="research-link" href="{{ '/publications/' | relative_url }}">Publications <span aria-hidden="true">→</span></a>
-    {% if site.author.googlescholar %}
-    <a class="research-link" href="{{ site.author.googlescholar | escape }}">Google Scholar <span aria-hidden="true">↗</span></a>
-    {% endif %}
-  </div>
-</section>
+I’m an AI researcher at Huawei AI Lab. I received my PhD in Statistics from The Chinese University of Hong Kong in 2025, where I was advised by [Professor Xinyuan Song](https://www.sta.cuhk.edu.hk/xysong/). Before that, I earned a BSc in Statistics and Data Science from Southern University of Science and Technology in 2021.
+
+My current research focuses on multimodal understanding and generation, streaming video models, and efficient inference. My doctoral research focused on Bayesian models for multivariate, longitudinal, and time-to-event data.
+
+**Email** · [yuyanghe@link.cuhk.edu.hk](mailto:yuyanghe@link.cuhk.edu.hk)
 
 <section class="research-group" aria-labelledby="featured-projects">
   <div class="research-group__header">
