@@ -15,7 +15,7 @@ Co-author of AURA 2.0, a streaming video language model that can initiate conver
 
 Core contributor to a unified visual creation model for video generation and editing.
 
-[Project page](https://lllydialee.github.io/Capybara-Project-Page/)
+[Project page](https://lllydialee.github.io/Capybara-Project-Page/) · [GitHub](https://github.com/xgen-universe/Capybara)
 
 ## Boogu-Image-0.1
 
