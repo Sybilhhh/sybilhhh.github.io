@@ -12,7 +12,7 @@ I’m an AI researcher at Huawei AI Lab. I received my PhD in Statistics from Th
 
 My current research focuses on multimodal understanding and generation, streaming video models, and efficient inference. My doctoral research focused on Bayesian models for multivariate, longitudinal, and time-to-event data.
 
-**Email** · [yuyanghe@link.cuhk.edu.hk](mailto:yuyanghe@link.cuhk.edu.hk)
+**Email** · [yuyanghe@link.cuhk.edu.hk](mailto:yuyanghe@link.cuhk.edu.hk) · [OpenReview](https://openreview.net/profile?id=%7EYuyang_He5)
 
 <section class="research-group" aria-labelledby="featured-projects">
   <div class="research-group__header">
