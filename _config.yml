@@ -24,7 +24,8 @@ repository: "Sybilhhh/sybilhhh.github.io"
 author:
   # Biographic information
   avatar: "yuyang-he-avatar.jpg"
-  avatar_view_box: "inset(35% 17% 18% 17%)"
+  avatar_view_box: "inset(27% 14% 21% 14%)"
+  avatar_max_width: 140
   name: "Yuyang He"
   pronouns         : # example: "she/her"  
   bio: "AI Researcher | PhD in Statistics, CUHK"
