@@ -22,7 +22,3 @@ Core contributor to a unified visual creation model for video generation and edi
 Contributor to an agentic framework for multimodal generation.
 
 [Technical report](https://arxiv.org/abs/2607.13125)
-
-## Design2Code-Text and WebSight-Text
-
-Research on multimodal text-to-HTML generation spanning synthetic data, evaluation, and model fine-tuning.
