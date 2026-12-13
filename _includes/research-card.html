@@ -1,0 +1,48 @@
+{% assign item = include.item %}
+{% assign paper = include.paper %}
+{% assign heading = include.heading | default: "h3" %}
+{% if paper %}
+  {% assign card_url = paper.url | relative_url %}
+{% else %}
+  {% assign card_url = item.links.first.url %}
+{% endif %}
+<article class="research-card">
+  {% if item.image %}
+  <div class="research-card__media{% if include.project %} research-card__media--project{% endif %}">
+    {% assign image_path = '/images/research/' | append: item.image %}
+    <img src="{{ image_path | relative_url }}" alt="{{ item.alt | escape }}" width="640" height="400" loading="lazy" decoding="async">
+  </div>
+  {% endif %}
+  <div class="research-card__body">
+    <{{ heading }} class="research-card__title">
+      <a href="{{ card_url | escape }}">{{ paper.title | default: item.title | escape }}</a>
+    </{{ heading }}>
+    {% if paper.excerpt %}
+    <p class="research-card__summary">{{ paper.excerpt | strip_html | strip | escape | replace: 'Yuyang He', '<strong>Yuyang He</strong>' }}</p>
+    {% elsif item.description %}
+    <p class="research-card__summary">{{ item.description | escape }}</p>
+    {% endif %}
+    <ul class="research-card__tags" aria-label="{% if paper %}Publication information{% else %}Project information{% endif %}">
+      {% if item.label or paper.venue %}
+      <li class="research-tag research-tag--primary">{{ item.label | default: paper.venue | escape }}</li>
+      {% endif %}
+      {% if paper.date %}
+      <li class="research-tag research-tag--year">{{ paper.date | date: '%Y' }}</li>
+      {% endif %}
+      {% for tag in item.tags %}
+      <li class="research-tag">{{ tag | escape }}</li>
+      {% endfor %}
+    </ul>
+    <div class="research-links">
+      {% if paper.paperurl %}
+      <a class="research-link" href="{{ paper.paperurl | escape }}">Paper <span aria-hidden="true">↗</span></a>
+      {% endif %}
+      {% if item.code %}
+      <a class="research-link" href="{{ item.code | escape }}">Code <span aria-hidden="true">↗</span></a>
+      {% endif %}
+      {% for link in item.links %}
+      <a class="research-link" href="{{ link.url | escape }}">{{ link.label | escape }} <span aria-hidden="true">↗</span></a>
+      {% endfor %}
+    </div>
+  </div>
+</article>

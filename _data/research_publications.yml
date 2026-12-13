@@ -1,0 +1,31 @@
+mixed-membership-latent-variable:
+  image: mixed-membership.webp
+  alt: Illustration of observations with different mixtures of three latent profiles
+  label: Biometrics
+  tags: [Latent variable models, Mixed membership]
+  code: https://github.com/Sybilhhh/MMLVM
+
+joint-mixed-membership:
+  image: joint-model.webp
+  alt: Illustration of longitudinal trajectories and time-to-event observations
+  label: The Annals of Applied Statistics
+  tags: [Longitudinal data, Survival analysis]
+  code: https://github.com/Sybilhhh/Joint-Mixed-Membership
+
+d-loop:
+  image: d-loop.webp
+  alt: Diagram of iterative diffusion drafting and target-model verification
+  label: arXiv preprint
+  tags: [Speculative decoding, Diffusion drafting]
+
+meminstream:
+  image: meminstream.webp
+  alt: MemInStream benchmark figure showing how temporal evidence is used to evaluate video memory
+  label: arXiv preprint
+  tags: [Video memory, Benchmark]
+
+fastbench:
+  image: fastbench.webp
+  alt: FastBench overview of high-dynamic scenarios in real-world video streams
+  label: arXiv preprint
+  tags: [Streaming video, Benchmark]
