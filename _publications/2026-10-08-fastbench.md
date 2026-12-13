@@ -1,7 +1,7 @@
 ---
 title: "FastBench: Can Streaming VLMs Perceive High-Dynamic Real-World Streams?"
 collection: "publications"
-category: "preprints"
+category: "multimodal-understanding"
 permalink: "/publication/fastbench/"
 venue: "arXiv:2610.12427"
 paperurl: "https://arxiv.org/abs/2610.12427"
