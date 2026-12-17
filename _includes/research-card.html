@@ -31,9 +31,9 @@
     {% endif %}
     <ul class="research-card__tags" aria-label="{% if paper %}Publication information{% else %}Project information{% endif %}">
       {% if item.label or paper.venue %}
-      <li class="research-tag research-tag--primary">{{ item.label | default: paper.venue | escape }}</li>
+      <li class="research-tag research-tag--primary">{{ paper.acceptance | default: item.label | default: paper.venue | escape }}</li>
       {% endif %}
-      {% if paper.date %}
+      {% if paper.date and paper.acceptance == nil %}
       <li class="research-tag research-tag--year">{{ paper.date | date: '%Y' }}</li>
       {% endif %}
       {% for tag in item.tags %}

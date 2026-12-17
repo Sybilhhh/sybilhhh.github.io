@@ -18,7 +18,6 @@ d-loop:
   image: d-loop-figure-1.webp
   alt: Original comparison of the DFlash and D-Loop drafting procedures
   figure: Figure 1
-  label: arXiv preprint
   tags: [Speculative decoding, Diffusion drafting]
 
 meminstream:
